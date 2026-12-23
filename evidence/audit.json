@@ -1,0 +1,79 @@
+{
+  "input_sha256": "11c6c7acd24236c1a08fbee8d81cf52dd300508dce671c95e0b6d3c1a52f49fe",
+  "records": 12,
+  "buffer_minutes": 15,
+  "error_records": 9,
+  "warning_only_records": 1,
+  "clean_records": 2,
+  "issue_counts": {
+    "CONFLICTING_BOOKING_ID": 1,
+    "DUPLICATE_BOOKING": 1,
+    "GUIDE_OVERLAP": 1,
+    "INVALID_INTERVAL": 1,
+    "INVALID_TIMESTAMP": 1,
+    "OVER_CAPACITY": 1,
+    "TURNAROUND_BUFFER": 1
+  },
+  "issues": [
+    {
+      "code": "GUIDE_OVERLAP",
+      "severity": "error",
+      "records": [
+        1,
+        2
+      ],
+      "detail": "same guide allocated overlapping active bookings"
+    },
+    {
+      "code": "OVER_CAPACITY",
+      "severity": "error",
+      "records": [
+        3
+      ],
+      "detail": "guest count exceeds stated capacity"
+    },
+    {
+      "code": "DUPLICATE_BOOKING",
+      "severity": "error",
+      "records": [
+        4,
+        5
+      ],
+      "detail": "identical required fields repeated; verify before removing"
+    },
+    {
+      "code": "INVALID_TIMESTAMP",
+      "severity": "error",
+      "records": [
+        7
+      ],
+      "detail": "start_at must include date, time and UTC offset"
+    },
+    {
+      "code": "INVALID_INTERVAL",
+      "severity": "error",
+      "records": [
+        8
+      ],
+      "detail": "end must be after start"
+    },
+    {
+      "code": "CONFLICTING_BOOKING_ID",
+      "severity": "error",
+      "records": [
+        11,
+        12
+      ],
+      "detail": "same identifier with differing fields; manual reconciliation required"
+    },
+    {
+      "code": "TURNAROUND_BUFFER",
+      "severity": "warning",
+      "records": [
+        4,
+        6
+      ],
+      "detail": "same guide has less than 15 minutes between bookings"
+    }
+  ]
+}

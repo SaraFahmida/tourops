@@ -1,0 +1,8 @@
+code,severity,records,detail
+GUIDE_OVERLAP,error,1;2,same guide allocated overlapping active bookings
+OVER_CAPACITY,error,3,guest count exceeds stated capacity
+DUPLICATE_BOOKING,error,4;5,identical required fields repeated; verify before removing
+INVALID_TIMESTAMP,error,7,"start_at must include date, time and UTC offset"
+INVALID_INTERVAL,error,8,end must be after start
+CONFLICTING_BOOKING_ID,error,11;12,same identifier with differing fields; manual reconciliation required
+TURNAROUND_BUFFER,warning,4;6,same guide has less than 15 minutes between bookings

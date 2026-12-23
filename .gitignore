@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+runtime/
+
+.env.*
+*.log
+.DS_Store
+node_modules/
+.openai/
+dist/

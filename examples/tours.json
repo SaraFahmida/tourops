@@ -1,0 +1,329 @@
+{
+  "guides": [
+    {
+      "id": "Hana",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "qualifications": [
+        "city",
+        "museum"
+      ],
+      "capacity": 10,
+      "availability": [
+        {
+          "start": "2027-01-08T08:30:00+09:00",
+          "end": "2027-01-08T19:00:00+09:00",
+          "start_location": "Shinjuku",
+          "end_location": "Shinjuku"
+        }
+      ],
+      "replacement_cost": 500
+    },
+    {
+      "id": "Ren",
+      "languages": [
+        "English"
+      ],
+      "qualifications": [
+        "city",
+        "museum"
+      ],
+      "capacity": 12,
+      "availability": [
+        {
+          "start": "2027-01-08T08:30:00+09:00",
+          "end": "2027-01-08T19:00:00+09:00",
+          "start_location": "Asakusa",
+          "end_location": "Asakusa"
+        }
+      ],
+      "replacement_cost": 1000
+    },
+    {
+      "id": "Mina",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "qualifications": [
+        "city"
+      ],
+      "capacity": 8,
+      "availability": [
+        {
+          "start": "2027-01-08T08:30:00+09:00",
+          "end": "2027-01-08T19:00:00+09:00",
+          "start_location": "Shinjuku",
+          "end_location": "Shinjuku"
+        }
+      ],
+      "replacement_cost": 1500
+    },
+    {
+      "id": "Kai",
+      "languages": [
+        "English",
+        "Japanese"
+      ],
+      "qualifications": [
+        "city",
+        "museum"
+      ],
+      "capacity": 12,
+      "availability": [
+        {
+          "start": "2027-01-08T10:00:00+09:00",
+          "end": "2027-01-08T17:30:00+09:00",
+          "start_location": "Ueno",
+          "end_location": "Ueno"
+        }
+      ],
+      "replacement_cost": 2000
+    },
+    {
+      "id": "Sora",
+      "languages": [
+        "English"
+      ],
+      "qualifications": [
+        "city"
+      ],
+      "capacity": 6,
+      "availability": [
+        {
+          "start": "2027-01-08T08:30:00+09:00",
+          "end": "2027-01-08T14:30:00+09:00",
+          "start_location": "Asakusa",
+          "end_location": "Asakusa"
+        }
+      ],
+      "replacement_cost": 2500
+    }
+  ],
+  "bookings": [
+    {
+      "id": "B101",
+      "original_guide": "Hana",
+      "language": "English",
+      "party": 8,
+      "original_variant": "garden",
+      "variants": [
+        {
+          "id": "garden",
+          "start": "2027-01-08T10:00:00+09:00",
+          "end": "2027-01-08T12:00:00+09:00",
+          "start_location": "Shinjuku",
+          "end_location": "Shinjuku",
+          "risk_tags": [
+            "outdoor"
+          ],
+          "qualification": "city",
+          "capacity": 12,
+          "extra_cost": 0,
+          "activities": [
+            {
+              "name": "garden visit",
+              "start": "2027-01-08T10:00:00+09:00",
+              "end": "2027-01-08T12:00:00+09:00",
+              "opens": "2027-01-08T09:00:00+09:00",
+              "closes": "2027-01-08T17:00:00+09:00",
+              "fixed_reservation": false
+            }
+          ]
+        },
+        {
+          "id": "museum",
+          "start": "2027-01-08T10:00:00+09:00",
+          "end": "2027-01-08T12:00:00+09:00",
+          "start_location": "Ueno",
+          "end_location": "Ueno",
+          "risk_tags": [],
+          "qualification": "museum",
+          "capacity": 12,
+          "extra_cost": 600,
+          "activities": [
+            {
+              "name": "museum visit",
+              "start": "2027-01-08T10:00:00+09:00",
+              "end": "2027-01-08T12:00:00+09:00",
+              "opens": "2027-01-08T09:00:00+09:00",
+              "closes": "2027-01-08T17:00:00+09:00",
+              "fixed_reservation": false
+            }
+          ]
+        }
+      ],
+      "wait_minutes": 15,
+      "max_delay_minutes": 60
+    },
+    {
+      "id": "B102",
+      "original_guide": "Ren",
+      "language": "English",
+      "party": 7,
+      "original_variant": "temple",
+      "variants": [
+        {
+          "id": "temple",
+          "start": "2027-01-08T10:30:00+09:00",
+          "end": "2027-01-08T12:30:00+09:00",
+          "start_location": "Asakusa",
+          "end_location": "Asakusa",
+          "risk_tags": [
+            "outdoor"
+          ],
+          "qualification": "city",
+          "capacity": 12,
+          "extra_cost": 0,
+          "activities": [
+            {
+              "name": "temple visit",
+              "start": "2027-01-08T10:30:00+09:00",
+              "end": "2027-01-08T12:30:00+09:00",
+              "opens": "2027-01-08T09:00:00+09:00",
+              "closes": "2027-01-08T17:00:00+09:00",
+              "fixed_reservation": false
+            }
+          ]
+        },
+        {
+          "id": "craft",
+          "start": "2027-01-08T10:30:00+09:00",
+          "end": "2027-01-08T12:30:00+09:00",
+          "start_location": "Asakusa",
+          "end_location": "Asakusa",
+          "risk_tags": [],
+          "qualification": "city",
+          "capacity": 12,
+          "extra_cost": 600,
+          "activities": [
+            {
+              "name": "craft visit",
+              "start": "2027-01-08T10:30:00+09:00",
+              "end": "2027-01-08T12:30:00+09:00",
+              "opens": "2027-01-08T09:00:00+09:00",
+              "closes": "2027-01-08T17:00:00+09:00",
+              "fixed_reservation": false
+            }
+          ]
+        }
+      ],
+      "wait_minutes": 15,
+      "max_delay_minutes": 60
+    },
+    {
+      "id": "B103",
+      "original_guide": "Mina",
+      "language": "Hindi",
+      "party": 5,
+      "original_variant": "food",
+      "variants": [
+        {
+          "id": "food",
+          "start": "2027-01-08T13:00:00+09:00",
+          "end": "2027-01-08T15:00:00+09:00",
+          "start_location": "Shinjuku",
+          "end_location": "Shinjuku",
+          "risk_tags": [],
+          "qualification": "city",
+          "capacity": 12,
+          "extra_cost": 0,
+          "activities": [
+            {
+              "name": "food visit",
+              "start": "2027-01-08T13:00:00+09:00",
+              "end": "2027-01-08T15:00:00+09:00",
+              "opens": "2027-01-08T09:00:00+09:00",
+              "closes": "2027-01-08T17:00:00+09:00",
+              "fixed_reservation": false
+            }
+          ]
+        }
+      ],
+      "wait_minutes": 15,
+      "max_delay_minutes": 60
+    },
+    {
+      "id": "B104",
+      "original_guide": "Hana",
+      "language": "Japanese",
+      "party": 9,
+      "original_variant": "gallery",
+      "variants": [
+        {
+          "id": "gallery",
+          "start": "2027-01-08T13:00:00+09:00",
+          "end": "2027-01-08T15:00:00+09:00",
+          "start_location": "Ueno",
+          "end_location": "Ueno",
+          "risk_tags": [],
+          "qualification": "museum",
+          "capacity": 12,
+          "extra_cost": 0,
+          "activities": [
+            {
+              "name": "gallery visit",
+              "start": "2027-01-08T13:00:00+09:00",
+              "end": "2027-01-08T15:00:00+09:00",
+              "opens": "2027-01-08T09:00:00+09:00",
+              "closes": "2027-01-08T17:00:00+09:00",
+              "fixed_reservation": false
+            }
+          ]
+        }
+      ],
+      "wait_minutes": 15,
+      "max_delay_minutes": 60
+    },
+    {
+      "id": "B105",
+      "original_guide": "Ren",
+      "language": "English",
+      "party": 5,
+      "original_variant": "market",
+      "variants": [
+        {
+          "id": "market",
+          "start": "2027-01-08T14:00:00+09:00",
+          "end": "2027-01-08T16:00:00+09:00",
+          "start_location": "Asakusa",
+          "end_location": "Asakusa",
+          "risk_tags": [],
+          "qualification": "city",
+          "capacity": 12,
+          "extra_cost": 0,
+          "activities": [
+            {
+              "name": "market visit",
+              "start": "2027-01-08T14:00:00+09:00",
+              "end": "2027-01-08T16:00:00+09:00",
+              "opens": "2027-01-08T09:00:00+09:00",
+              "closes": "2027-01-08T17:00:00+09:00",
+              "fixed_reservation": false
+            }
+          ]
+        }
+      ],
+      "wait_minutes": 15,
+      "max_delay_minutes": 60
+    }
+  ],
+  "travel_minutes": {
+    "Shinjuku": {
+      "Ueno": 35,
+      "Asakusa": 45
+    },
+    "Ueno": {
+      "Shinjuku": 35,
+      "Asakusa": 20
+    },
+    "Asakusa": {
+      "Shinjuku": 45,
+      "Ueno": 20
+    }
+  },
+  "handover_buffer_minutes": 15,
+  "approved_variants": {}
+}

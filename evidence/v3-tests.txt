@@ -1,0 +1,33 @@
+test_checkin_not_absence (test_live_ops.LiveTests.test_checkin_not_absence) ... ok
+test_clock_cannot_reverse (test_live_ops.LiveTests.test_clock_cannot_reverse) ... ok
+test_customer_wait_boundary (test_live_ops.LiveTests.test_customer_wait_boundary) ... ok
+test_fixed_reservation_cannot_shift (test_live_ops.LiveTests.test_fixed_reservation_cannot_shift) ... ok
+test_guide_absence_requires_evidence (test_live_ops.LiveTests.test_guide_absence_requires_evidence) ... ok
+test_late_customer_requires_consent (test_live_ops.LiveTests.test_late_customer_requires_consent) ... ok
+test_overrun_cascade (test_live_ops.LiveTests.test_overrun_cascade) ... ok
+test_start_requires_arrivals (test_live_ops.LiveTests.test_start_requires_arrivals) ... ok
+test_strategies (test_live_ops.LiveTests.test_strategies) ... ok
+test_bad_headers (test_quality.TestAudit.test_bad_headers) ... ok
+test_buffer_and_adjacent (test_quality.TestAudit.test_buffer_and_adjacent) ... ok
+test_capacity_and_timestamps (test_quality.TestAudit.test_capacity_and_timestamps) ... ok
+test_clean (test_quality.TestAudit.test_clean) ... ok
+test_cli_refuses_overwrite (test_quality.TestAudit.test_cli_refuses_overwrite) ... ok
+test_duplicates_and_conflicts (test_quality.TestAudit.test_duplicates_and_conflicts) ... ok
+test_malformed_row (test_quality.TestAudit.test_malformed_row) ... ok
+test_pending_overlap_warning (test_quality.TestAudit.test_pending_overlap_warning) ... ok
+test_sample_expected_findings (test_quality.TestAudit.test_sample_expected_findings) ... ok
+test_unknown_status_and_bad_counts (test_quality.TestAudit.test_unknown_status_and_bad_counts) ... ok
+test_utc_overlap_and_cancelled (test_quality.TestAudit.test_utc_overlap_and_cancelled) ... ok
+test_all_absent (test_tour_ops.RecoveryTests.test_all_absent) ... ok
+test_all_consent (test_tour_ops.RecoveryTests.test_all_consent) ... ok
+test_baseline (test_tour_ops.RecoveryTests.test_baseline) ... ok
+test_consent_is_specific (test_tour_ops.RecoveryTests.test_consent_is_specific) ... ok
+test_disruption (test_tour_ops.RecoveryTests.test_disruption) ... ok
+test_no_language_fallback (test_tour_ops.RecoveryTests.test_no_language_fallback) ... ok
+test_persisted_workflow (test_tour_ops.RecoveryTests.test_persisted_workflow) ... ok
+test_travel_pair (test_tour_ops.RecoveryTests.test_travel_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 2.801s
+
+OK
