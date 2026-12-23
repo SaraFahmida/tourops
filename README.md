@@ -1,5 +1,7 @@
 # TourOps v3 — Tour Dispatch & Disruption Recovery
 
+**[Live interactive app](https://tourops-shara.convivialfoxglove2.chatgpt.site)** · No sign-in required · First load downloads the browser Python runtime.
+
 An AI-assisted educational prototype, supplied as a learning scaffold and reviewed and tested by Shara Fahmida Islam. Inspired by the operational challenges of inbound tourism, with **entirely fictional** guides, bookings, itineraries, travel estimates and costs. No employer affiliation or live booking integration.
 
 ## Overview
@@ -19,7 +21,7 @@ On December 24, 2026 (JST), the 28 tests passed on the extracted source and the 
 
 The [browser demo source](browser-demo/README.md) runs the original Python dispatcher, event model and SciPy MILP optimizer in a dedicated Pyodide Web Worker. Each browser tab has isolated simulation state; no server-side database or real customer information is required. The first visit loads the pinned Python runtime and scientific libraries. The supplied local HTTP server remains available unchanged for native Python development.
 
-Verification: 28/28 native automated tests passed locally and in GitHub Actions. All 27 browser-compatible original tests passed in the actual WebAssembly runtime; one CLI subprocess-only test is explicitly excluded because browsers cannot spawn OS processes. Browser adapter checks verified baseline and disruption recovery, consent, plan acknowledgement, restoration, reset, delayed customers and generated variant approval.
+Verification: 28/28 native automated tests passed locally and in GitHub Actions. All 27 browser-compatible original tests passed in the actual WebAssembly runtime; one CLI subprocess-only test is explicitly excluded because browsers cannot spawn OS processes. Browser adapter checks verified baseline and disruption recovery, consent, plan acknowledgement, restoration, reset, delayed customers and generated variant approval. The live interactive app was separately verified in a browser: rain and guide absence recovered 3/5 bookings; adding fictional consent for one specific alternative increased coverage to 4/5.
 
 See [V3 guide](V3_GUIDE.md) for the full event model and demonstration steps, and [V2 guide](V2_GUIDE.md) for the prior recovery version. The original read-only booking quality documentation is retained below.
 
